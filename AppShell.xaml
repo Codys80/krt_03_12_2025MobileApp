@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="krt_03_12_2025MobileApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:krt_03_12_2025MobileApp"
+    Shell.FlyoutBehavior="Disabled"
+    Title="Bartosz Semczuk"
+    HeightRequest="800"
+    WidthRequest="500"
+    >
+
+    <ShellContent
+        Title="Felgi"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>

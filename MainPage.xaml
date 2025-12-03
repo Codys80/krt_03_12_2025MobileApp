@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="krt_03_12_2025MobileApp.MainPage"
+             HeightRequest="800"
+             WidthRequest="500"
+             BackgroundColor="AntiqueWhite"
+             >
+
+    <ScrollView
+        HeightRequest="800"
+        WidthRequest="500"
+        >
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                HorizontalOptions="CenterAndExpand"
+                x:Name="imgFelgs"
+                Source="f0.jpg"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a race car number eight" />
+
+            <Label
+                HorizontalOptions="CenterAndExpand"
+                x:Name="lblFelgs"
+                Text="Felga nr 1"
+                FontSize="50"
+                TextColor="Black"
+                SemanticProperties.HeadingLevel="Level1" 
+                />
+            
+            <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
+                
+                <Button 
+                TextColor="White"
+                 WidthRequest="150"
+                 BackgroundColor="SaddleBrown"
+                 x:Name="btnPrev"
+                 Text="Poprzednia" 
+                 SemanticProperties.Hint="Counts the number of times you click"
+                 Clicked="OnPrevClicked"
+                 HorizontalOptions="Start" 
+                 Margin="10"
+                />
+                
+                <Button
+                TextColor="White"
+                 WidthRequest="150"
+                 BackgroundColor="SaddleBrown"
+                 x:Name="btnNext"
+                 Text="Następna" 
+                 SemanticProperties.Hint="Counts the number of times you click"
+                 Clicked="OnNextClicked"
+                 HorizontalOptions="End" 
+                 Margin="10"
+                />
+                
+            </HorizontalStackLayout>
+            
+            <HorizontalStackLayout>
+                <Label
+                    Text="Wybierz felgę"   
+                    TextColor="Black"
+                />
+                <Entry
+                    TextColor="Black"
+                    x:Name="entFelg"
+                    Completed="OnEntryCompleted"
+                    WidthRequest="200"
+                    PlaceholderColor="black"
+                    HorizontalOptions="Center"
+                    Placeholder="Podaj numer felgi (1-10)"
+                />
+            </HorizontalStackLayout>
+
+            <Button
+                TextColor="White"
+                WidthRequest="300"
+                BackgroundColor="SaddleBrown"
+                x:Name="btnRandom"
+                Text="Wylosuj dla mnie felgę" 
+                Clicked="OnRandomClicked"
+                HorizontalOptions="Fill" 
+            />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
